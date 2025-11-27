@@ -40,6 +40,12 @@
     ],
     "types": ["./cloudflare-env.d.ts", "node"]
   },
-  "include": ["src/**/*.{ts,tsx}", "scripts/**/*.{ts,tsx}", "next-env.d.ts", ".next/types/**/*.ts"],
+  "include": [
+    "src/**/*.{ts,tsx}",
+    "scripts/**/*.{ts,tsx}",
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    "cloudflare-env.d.ts"
+  ],
   "exclude": ["node_modules"]
 }
