@@ -37,4 +37,5 @@ jobs:
       - name: Typecheck
         shell: bash
         run: |
+          pnpm run cf-typegen
           pnpm run typecheck
